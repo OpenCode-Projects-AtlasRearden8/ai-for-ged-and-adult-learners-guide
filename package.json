@@ -1,0 +1,17 @@
+{
+  "name": "back-to-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A warm, practical beginner manual for adults returning to study for a GED or community-college placement test.",
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test",
+    "serve": "python3 -m http.server 8000 --directory site"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
